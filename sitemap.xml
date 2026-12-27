@@ -1,62 +1,62 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://mdjamrulmia.github.io/UpLens/</loc>
+    <loc>https://uplens.infinicoredataworks.com/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://mdjamrulmia.github.io/UpLens/assets/UpLens-Logo-2048x2048.jpg</image:loc>
+      <image:loc>https://uplens.infinicoredataworks.com/assets/UpLens-Logo-2048x2048.jpg</image:loc>
       <image:title>UpLens Official Logo — Upwork Profile Highlights &amp; CV Builder by InfiniCore DataWorks</image:title>
       <image:caption>High-resolution official app icon for UpLens Chrome Extension by InfiniCore DataWorks.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://mdjamrulmia.github.io/UpLens/assets/UpLens-Marquee-Promo-1400x560.jpg</image:loc>
+      <image:loc>https://uplens.infinicoredataworks.com/assets/UpLens-Marquee-Promo-1400x560.jpg</image:loc>
       <image:title>UpLens Chrome Extension — Upwork Profile Highlights Search, Auto-Match &amp; CV Builder | InfiniCore DataWorks</image:title>
       <image:caption>UpLens by InfiniCore DataWorks adds instant search and auto-match inside Upwork Add Profile Highlights, syncs full work history, and exports A4 PDF freelance CVs.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://mdjamrulmia.github.io/UpLens/assets/01-UpLens-Proposal-Highlight-Search-1280x800.jpg</image:loc>
+      <image:loc>https://uplens.infinicoredataworks.com/assets/01-UpLens-Proposal-Highlight-Search-1280x800.jpg</image:loc>
       <image:title>UpLens Instant Proposal Highlight Search &amp; Auto-Match on Upwork | InfiniCore DataWorks</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://mdjamrulmia.github.io/UpLens/assets/02-UpLens-Work-History-Analytics-Dashboard-1280x800.jpg</image:loc>
+      <image:loc>https://uplens.infinicoredataworks.com/assets/02-UpLens-Work-History-Analytics-Dashboard-1280x800.jpg</image:loc>
       <image:title>UpLens Work History Analytics Dashboard &amp; Verified Earnings | InfiniCore DataWorks</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://mdjamrulmia.github.io/UpLens/assets/03-UpLens-Client-Feedback-Deep-Sync-1280x800.jpg</image:loc>
+      <image:loc>https://uplens.infinicoredataworks.com/assets/03-UpLens-Client-Feedback-Deep-Sync-1280x800.jpg</image:loc>
       <image:title>UpLens Client Feedback Explorer &amp; Deep Sync Contract History | InfiniCore DataWorks</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://mdjamrulmia.github.io/UpLens/assets/04-UpLens-Freelance-CV-PDF-Builder-1280x800.jpg</image:loc>
+      <image:loc>https://uplens.infinicoredataworks.com/assets/04-UpLens-Freelance-CV-PDF-Builder-1280x800.jpg</image:loc>
       <image:title>UpLens 1-Click Freelance CV &amp; Print-Ready A4 PDF Builder | InfiniCore DataWorks</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://mdjamrulmia.github.io/UpLens/assets/05-UpLens-Themes-Export-Privacy-1280x800.jpg</image:loc>
+      <image:loc>https://uplens.infinicoredataworks.com/assets/05-UpLens-Themes-Export-Privacy-1280x800.jpg</image:loc>
       <image:title>UpLens 5 Color Themes, CSV/JSON Export &amp; 100% Local Privacy | InfiniCore DataWorks</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://mdjamrulmia.github.io/UpLens/support.html</loc>
+    <loc>https://uplens.infinicoredataworks.com/support.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mdjamrulmia.github.io/UpLens/privacy.html</loc>
+    <loc>https://uplens.infinicoredataworks.com/privacy.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mdjamrulmia.github.io/UpLens/pricing.md</loc>
+    <loc>https://uplens.infinicoredataworks.com/pricing.md</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mdjamrulmia.github.io/UpLens/llms.txt</loc>
+    <loc>https://uplens.infinicoredataworks.com/llms.txt</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

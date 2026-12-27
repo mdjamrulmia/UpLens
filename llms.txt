@@ -1,12 +1,12 @@
-# UpLens — Upwork Profile Highlights & CV Builder
+﻿# UpLens — Upwork Profile Highlights & CV Builder
 
 > UpLens is a local-first Google Chrome extension by InfiniCore DataWorks that helps Upwork freelancers instantly search and auto-match past contracts and portfolio items inside Upwork's "Add profile highlights" modal, sync complete work history and client reviews locally, export CSV/JSON backups, and generate a print-ready A4 PDF freelance CV.
 
 - Publisher: InfiniCore DataWorks
-- Official Website: https://mdjamrulmia.github.io/UpLens/
-- Support & Documentation: https://mdjamrulmia.github.io/UpLens/support.html
-- Privacy Policy: https://mdjamrulmia.github.io/UpLens/privacy.html
-- Structured Pricing: https://mdjamrulmia.github.io/UpLens/pricing.md
+- Official Website: https://uplens.infinicoredataworks.com/
+- Support & Documentation: https://uplens.infinicoredataworks.com/support.html
+- Privacy Policy: https://uplens.infinicoredataworks.com/privacy.html
+- Structured Pricing: https://uplens.infinicoredataworks.com/pricing.md
 - Contact: info@infinicoredataworks.com
 
 ## Key Capabilities

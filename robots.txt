@@ -1,4 +1,4 @@
-User-agent: *
+﻿User-agent: *
 Allow: /
 
-Sitemap: https://mdjamrulmia.github.io/UpLens/sitemap.xml
+Sitemap: https://uplens.infinicoredataworks.com/sitemap.xml
