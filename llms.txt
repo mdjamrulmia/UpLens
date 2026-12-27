@@ -1,0 +1,25 @@
+# UpLens — Upwork Profile Highlights & CV Builder
+
+> UpLens is a local-first Google Chrome extension by InfiniCore DataWorks that helps Upwork freelancers instantly search and auto-match past contracts and portfolio items inside Upwork's "Add profile highlights" modal, sync complete work history and client reviews locally, export CSV/JSON backups, and generate a print-ready A4 PDF freelance CV.
+
+- Publisher: InfiniCore DataWorks
+- Official Website: https://mdjamrulmia.github.io/UpLens/
+- Support & Documentation: https://mdjamrulmia.github.io/UpLens/support.html
+- Privacy Policy: https://mdjamrulmia.github.io/UpLens/privacy.html
+- Structured Pricing: https://mdjamrulmia.github.io/UpLens/pricing.md
+- Contact: info@infinicoredataworks.com
+
+## Key Capabilities
+- **Proposal Highlight Search & Auto-Match**: Indexes paginated "Upwork jobs" and "Portfolio" highlight modals, extracts target job title and skills from the active proposal page, and auto-ranks best-matching contracts (with tech synonym expansion).
+- **1-Click Cross-Page Selection**: Automatically navigates pagination and clicks "Select highlight" on matched contracts located on any page.
+- **Complete Profile Work History Sync**: Captures Completed and In-progress jobs, ratings, earnings, hours, hourly rates, badges (Top Rated / Top Rated Plus / JSS), skills, certifications, education, and employment history, plus optional Deep Sync for full job descriptions and direct contract URLs.
+- **Analytics Dashboard & 5 Color Themes**: Displays verified totals, yearly earnings growth bars, searchable/sortable contract tables, accordion client feedback cards, and CSV/JSON exports.
+- **A4 Freelance CV & PDF Builder**: Compiles synced Upwork career proof into a clean, print-ready A4 resume (Top 5, Top 15, Top 30, All Completed, or All Synced projects).
+- **100% Local Upwork Data Privacy**: All synced Upwork contracts, reviews, and earnings remain strictly in `chrome.storage.local` on the user's device.
+
+## Plans & Pricing (USD)
+- **7-Day Free Pro Trial**: Full Pro access for 7 days on install, no credit card required.
+- **Free Plan ($0)**: Up to 3 highlight pages (30 items), 5 Auto-Matches/day, 25 synced profile jobs, default Forest theme, Top 5 projects CV.
+- **UpLens Pro Monthly ($4.99/month)**: Unlimited highlight pages, unlimited Auto-Match, unlimited Profile & Deep Sync, all 5 themes, CSV/JSON export, unlimited full-portfolio PDF CV (up to 3 devices).
+- **UpLens Pro Yearly ($29/year)**: Full Pro features billed annually (~52% savings, up to 3 devices).
+- **UpLens Pro Lifetime ($49 one-time)**: Permanent Pro license with one-time payment (up to 3 devices).
